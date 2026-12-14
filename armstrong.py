@@ -1,0 +1,5 @@
+n=int(input("Enter a number: "))
+digit=str(n)
+power=len(digit)
+total=sum(int(digit)**power for digit in str(n))
+print("armstrong number" if total==n else "not armstrong number")
