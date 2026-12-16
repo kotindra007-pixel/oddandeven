@@ -1,0 +1,4 @@
+a=set([1,2,3])
+b={1,2,3}
+print(type(a))
+print(type(b))
