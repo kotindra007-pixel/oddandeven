@@ -1,0 +1,5 @@
+{
+  "name": "Maya",
+  "active": true,
+  "roles": ["editor", "reviewer"]
+}
